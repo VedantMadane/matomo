@@ -6494,46 +6494,45 @@ const MultiPairFieldvue_type_script_lang_ts_Field = useExternalPluginComponent('
 MultiPairFieldvue_type_script_lang_ts.render = MultiPairFieldvue_type_template_id_31708da0_render
 
 /* harmony default export */ var MultiPairField = (MultiPairFieldvue_type_script_lang_ts);
-// CONCATENATED MODULE: ./node_modules/@vue/cli-plugin-babel/node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/@vue/cli-plugin-babel/node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/@vue/cli-service/node_modules/vue-loader-v16/dist/templateLoader.js??ref--6!./node_modules/@vue/cli-service/node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/@vue/cli-service/node_modules/vue-loader-v16/dist??ref--1-1!./plugins/CoreHome/vue/src/PeriodSelector/PeriodSelector.vue?vue&type=template&id=22e6ffc4
+// CONCATENATED MODULE: ./node_modules/@vue/cli-plugin-babel/node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/@vue/cli-plugin-babel/node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/@vue/cli-service/node_modules/vue-loader-v16/dist/templateLoader.js??ref--6!./node_modules/@vue/cli-service/node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/@vue/cli-service/node_modules/vue-loader-v16/dist??ref--1-1!./plugins/CoreHome/vue/src/PeriodSelector/PeriodSelector.vue?vue&type=template&id=22f2b031
 
-const PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_1 = ["disabled"];
-const PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_2 = /*#__PURE__*/Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("span", {
+const PeriodSelectorvue_type_template_id_22f2b031_hoisted_1 = ["disabled"];
+const PeriodSelectorvue_type_template_id_22f2b031_hoisted_2 = /*#__PURE__*/Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("span", {
   class: "icon-chevron-left"
 }, null, -1);
-const PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_3 = [PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_2];
-const PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_4 = ["title"];
-const PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_5 = /*#__PURE__*/Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("span", {
+const PeriodSelectorvue_type_template_id_22f2b031_hoisted_3 = [PeriodSelectorvue_type_template_id_22f2b031_hoisted_2];
+const PeriodSelectorvue_type_template_id_22f2b031_hoisted_4 = ["title"];
+const PeriodSelectorvue_type_template_id_22f2b031_hoisted_5 = /*#__PURE__*/Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("span", {
   class: "icon icon-calendar"
 }, null, -1);
-const PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_6 = {
+const PeriodSelectorvue_type_template_id_22f2b031_hoisted_6 = {
   id: "periodMore",
   class: "dropdown"
 };
-const PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_7 = {
+const PeriodSelectorvue_type_template_id_22f2b031_hoisted_7 = {
   class: "flex"
 };
-const PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_8 = {
-  key: 0,
+const PeriodSelectorvue_type_template_id_22f2b031_hoisted_8 = {
   class: "period-date"
 };
-const PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_9 = {
-  key: 1,
+const PeriodSelectorvue_type_template_id_22f2b031_hoisted_9 = {
+  key: 0,
   class: "compare-checkbox"
 };
-const PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_10 = {
+const PeriodSelectorvue_type_template_id_22f2b031_hoisted_10 = {
   id: "comparePeriodToDropdown"
 };
-const PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_11 = {
-  key: 2,
+const PeriodSelectorvue_type_template_id_22f2b031_hoisted_11 = {
+  key: 1,
   class: "compare-date-range"
 };
-const PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_12 = {
+const PeriodSelectorvue_type_template_id_22f2b031_hoisted_12 = {
   id: "comparePeriodStartDate"
 };
-const PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_13 = /*#__PURE__*/Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("span", {
+const PeriodSelectorvue_type_template_id_22f2b031_hoisted_13 = /*#__PURE__*/Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("span", {
   class: "compare-dates-separator"
 }, null, -1);
-const PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_14 = {
+const PeriodSelectorvue_type_template_id_22f2b031_hoisted_14 = {
   id: "comparePeriodEndDate"
 };
 const _hoisted_15 = {
@@ -6543,11 +6542,12 @@ const _hoisted_16 = {
   id: "otherPeriods"
 };
 const _hoisted_17 = {
+  key: 0,
   class: "apply-button-container"
 };
 const _hoisted_18 = ["disabled", "value"];
 const _hoisted_19 = {
-  key: 0,
+  key: 1,
   id: "ajaxLoadingCalendar"
 };
 const _hoisted_20 = {
@@ -6558,7 +6558,7 @@ const _hoisted_22 = /*#__PURE__*/Object(external_commonjs_vue_commonjs2_vue_root
   class: "icon-chevron-right"
 }, null, -1);
 const _hoisted_23 = [_hoisted_22];
-function PeriodSelectorvue_type_template_id_22e6ffc4_render(_ctx, _cache, $props, $setup, $data, $options) {
+function PeriodSelectorvue_type_template_id_22f2b031_render(_ctx, _cache, $props, $setup, $data, $options) {
   const _component_DateRangePicker = Object(external_commonjs_vue_commonjs2_vue_root_Vue_["resolveComponent"])("DateRangePicker");
   const _component_PeriodDatePicker = Object(external_commonjs_vue_commonjs2_vue_root_Vue_["resolveComponent"])("PeriodDatePicker");
   const _component_Field = Object(external_commonjs_vue_commonjs2_vue_root_Vue_["resolveComponent"])("Field");
@@ -6577,28 +6577,28 @@ function PeriodSelectorvue_type_template_id_22e6ffc4_render(_ctx, _cache, $props
     class: "move-period move-period-prev",
     onClick: _cache[0] || (_cache[0] = $event => _ctx.movePeriod(-1)),
     disabled: _ctx.isPeriodMoveDisabled(-1)
-  }, PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_3, 8, PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_1)) : Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createCommentVNode"])("", true), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["withDirectives"])((Object(external_commonjs_vue_commonjs2_vue_root_Vue_["openBlock"])(), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementBlock"])("button", {
+  }, PeriodSelectorvue_type_template_id_22f2b031_hoisted_3, 8, PeriodSelectorvue_type_template_id_22f2b031_hoisted_1)) : Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createCommentVNode"])("", true), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["withDirectives"])((Object(external_commonjs_vue_commonjs2_vue_root_Vue_["openBlock"])(), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementBlock"])("button", {
     ref: "title",
     id: "date",
     class: "title",
     tabindex: "4",
     title: _ctx.translate('General_ChooseDate', _ctx.currentlyViewingText)
-  }, [PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_5, Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createTextVNode"])(" " + Object(external_commonjs_vue_commonjs2_vue_root_Vue_["toDisplayString"])(_ctx.currentlyViewingText), 1)], 8, PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_4)), [[_directive_tooltips]]), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_6, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_7, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", null, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["withDirectives"])(Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createVNode"])(_component_DateRangePicker, {
+  }, [PeriodSelectorvue_type_template_id_22f2b031_hoisted_5, Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createTextVNode"])(" " + Object(external_commonjs_vue_commonjs2_vue_root_Vue_["toDisplayString"])(_ctx.currentlyViewingText), 1)], 8, PeriodSelectorvue_type_template_id_22f2b031_hoisted_4)), [[_directive_tooltips]]), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", PeriodSelectorvue_type_template_id_22f2b031_hoisted_6, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", PeriodSelectorvue_type_template_id_22f2b031_hoisted_7, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", null, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["withDirectives"])(Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createVNode"])(_component_DateRangePicker, {
     class: "period-range",
     "start-date": _ctx.startRangeDate,
     "end-date": _ctx.endRangeDate,
     onRangeChange: _cache[1] || (_cache[1] = $event => _ctx.onRangeChange($event.start, $event.end)),
     onSubmit: _cache[2] || (_cache[2] = $event => _ctx.onApplyClicked())
-  }, null, 8, ["start-date", "end-date"]), [[external_commonjs_vue_commonjs2_vue_root_Vue_["vShow"], _ctx.selectedPeriod === 'range']]), _ctx.selectedPeriod !== 'range' ? (Object(external_commonjs_vue_commonjs2_vue_root_Vue_["openBlock"])(), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementBlock"])("div", PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_8, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createVNode"])(_component_PeriodDatePicker, {
+  }, null, 8, ["start-date", "end-date"]), [[external_commonjs_vue_commonjs2_vue_root_Vue_["vShow"], _ctx.calendarViewport === 'range']]), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["withDirectives"])(Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", PeriodSelectorvue_type_template_id_22f2b031_hoisted_8, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createVNode"])(_component_PeriodDatePicker, {
     id: "datepicker",
-    period: _ctx.selectedPeriod,
-    date: _ctx.periodValue === _ctx.selectedPeriod ? _ctx.dateValue : null,
+    period: _ctx.singleCalendarPeriod,
+    date: _ctx.singleCalendarDate,
     onSelect: _cache[3] || (_cache[3] = $event => _ctx.onDatePickerSelected($event.date))
-  }, null, 8, ["period", "date"])])) : Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createCommentVNode"])("", true), _ctx.isComparisonEnabled ? (Object(external_commonjs_vue_commonjs2_vue_root_Vue_["openBlock"])(), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementBlock"])("div", PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_9, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("label", null, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["withDirectives"])(Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("input", {
+  }, null, 8, ["period", "date"])], 512), [[external_commonjs_vue_commonjs2_vue_root_Vue_["vShow"], _ctx.calendarViewport === 'single']]), _ctx.isComparisonEnabled ? (Object(external_commonjs_vue_commonjs2_vue_root_Vue_["openBlock"])(), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementBlock"])("div", PeriodSelectorvue_type_template_id_22f2b031_hoisted_9, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("label", null, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["withDirectives"])(Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("input", {
     id: "comparePeriodTo",
     type: "checkbox",
     "onUpdate:modelValue": _cache[4] || (_cache[4] = $event => _ctx.isComparing = $event)
-  }, null, 512), [[external_commonjs_vue_commonjs2_vue_root_Vue_["vModelCheckbox"], _ctx.isComparing]]), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("span", null, Object(external_commonjs_vue_commonjs2_vue_root_Vue_["toDisplayString"])(_ctx.translate('General_CompareTo')), 1)]), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_10, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createVNode"])(_component_Field, {
+  }, null, 512), [[external_commonjs_vue_commonjs2_vue_root_Vue_["vModelCheckbox"], _ctx.isComparing]]), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("span", null, Object(external_commonjs_vue_commonjs2_vue_root_Vue_["toDisplayString"])(_ctx.translate('General_CompareTo')), 1)]), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", PeriodSelectorvue_type_template_id_22f2b031_hoisted_10, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createVNode"])(_component_Field, {
     modelValue: _ctx.comparePeriodType,
     "onUpdate:modelValue": _cache[5] || (_cache[5] = $event => _ctx.comparePeriodType = $event),
     style: Object(external_commonjs_vue_commonjs2_vue_root_Vue_["normalizeStyle"])({
@@ -6609,7 +6609,7 @@ function PeriodSelectorvue_type_template_id_22e6ffc4_render(_ctx, _cache, $props
     options: _ctx.comparePeriodDropdownOptions,
     "full-width": true,
     disabled: !_ctx.isComparing
-  }, null, 8, ["modelValue", "style", "options", "disabled"])])])) : Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createCommentVNode"])("", true), _ctx.isComparing && _ctx.comparePeriodType === 'custom' ? (Object(external_commonjs_vue_commonjs2_vue_root_Vue_["openBlock"])(), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementBlock"])("div", PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_11, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", null, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_12, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", null, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createVNode"])(_component_Field, {
+  }, null, 8, ["modelValue", "style", "options", "disabled"])])])) : Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createCommentVNode"])("", true), _ctx.isComparing && _ctx.comparePeriodType === 'custom' ? (Object(external_commonjs_vue_commonjs2_vue_root_Vue_["openBlock"])(), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementBlock"])("div", PeriodSelectorvue_type_template_id_22f2b031_hoisted_11, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", null, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", PeriodSelectorvue_type_template_id_22f2b031_hoisted_12, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", null, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createVNode"])(_component_Field, {
     modelValue: _ctx.compareStartDate,
     "onUpdate:modelValue": _cache[6] || (_cache[6] = $event => _ctx.compareStartDate = $event),
     name: 'comparePeriodStartDate',
@@ -6617,7 +6617,7 @@ function PeriodSelectorvue_type_template_id_22e6ffc4_render(_ctx, _cache, $props
     "full-width": true,
     title: _ctx.translate('CoreHome_StartDate'),
     placeholder: 'YYYY-MM-DD'
-  }, null, 8, ["modelValue", "title"])])]), PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_13, Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", PeriodSelectorvue_type_template_id_22e6ffc4_hoisted_14, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", null, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createVNode"])(_component_Field, {
+  }, null, 8, ["modelValue", "title"])])]), PeriodSelectorvue_type_template_id_22f2b031_hoisted_13, Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", PeriodSelectorvue_type_template_id_22f2b031_hoisted_14, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", null, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createVNode"])(_component_Field, {
     modelValue: _ctx.compareEndDate,
     "onUpdate:modelValue": _cache[7] || (_cache[7] = $event => _ctx.compareEndDate = $event),
     name: 'comparePeriodEndDate',
@@ -6640,14 +6640,14 @@ function PeriodSelectorvue_type_template_id_22e6ffc4_render(_ctx, _cache, $props
     "min-date": _ctx.piwikMinDate,
     "max-date": _ctx.piwikMaxDate,
     onSelect: _cache[12] || (_cache[12] = $event => _ctx.onPresetDateRangeSelected($event))
-  }, null, 8, ["modelValue", "checked-preset-id", "min-date", "max-date"])])])]), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", _hoisted_17, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("input", {
+  }, null, 8, ["modelValue", "checked-preset-id", "min-date", "max-date"])])])]), _ctx.shouldShowApplyButton ? (Object(external_commonjs_vue_commonjs2_vue_root_Vue_["openBlock"])(), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementBlock"])("div", _hoisted_17, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("input", {
     type: "submit",
     id: "calendarApply",
     class: "btn",
     onClick: _cache[13] || (_cache[13] = $event => _ctx.onApplyClicked()),
     disabled: !_ctx.isApplyEnabled(),
     value: _ctx.translate('General_Apply')
-  }, null, 8, _hoisted_18)]), _ctx.isLoadingNewPage ? (Object(external_commonjs_vue_commonjs2_vue_root_Vue_["openBlock"])(), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementBlock"])("div", _hoisted_19, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createVNode"])(_component_ActivityIndicator, {
+  }, null, 8, _hoisted_18)])) : Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createCommentVNode"])("", true), _ctx.isLoadingNewPage ? (Object(external_commonjs_vue_commonjs2_vue_root_Vue_["openBlock"])(), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementBlock"])("div", _hoisted_19, [Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createVNode"])(_component_ActivityIndicator, {
     loading: true
   }), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementVNode"])("div", _hoisted_20, Object(external_commonjs_vue_commonjs2_vue_root_Vue_["toDisplayString"])(_ctx.translate('SegmentEditor_LoadingSegmentedDataMayTakeSomeTime')), 1)])) : Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createCommentVNode"])("", true)]), _ctx.canShowMovePeriod ? (Object(external_commonjs_vue_commonjs2_vue_root_Vue_["openBlock"])(), Object(external_commonjs_vue_commonjs2_vue_root_Vue_["createElementBlock"])("button", {
     key: 1,
@@ -6660,7 +6660,7 @@ function PeriodSelectorvue_type_template_id_22e6ffc4_render(_ctx, _cache, $props
     onClosed: _ctx.onClosed
   }]]);
 }
-// CONCATENATED MODULE: ./plugins/CoreHome/vue/src/PeriodSelector/PeriodSelector.vue?vue&type=template&id=22e6ffc4
+// CONCATENATED MODULE: ./plugins/CoreHome/vue/src/PeriodSelector/PeriodSelector.vue?vue&type=template&id=22f2b031
 
 // CONCATENATED MODULE: ./node_modules/@vue/cli-plugin-babel/node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/@vue/cli-plugin-babel/node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/@vue/cli-service/node_modules/vue-loader-v16/dist/templateLoader.js??ref--6!./node_modules/@vue/cli-service/node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/@vue/cli-service/node_modules/vue-loader-v16/dist??ref--1-1!./plugins/CoreHome/vue/src/PeriodSelector/PresetDateRanges.vue?vue&type=template&id=f17c959c
 
@@ -7101,6 +7101,9 @@ function isValidDate(d) {
   }
   return !Number.isNaN(d.getTime());
 }
+function isSingleCalendarPeriod(period) {
+  return period === 'day' || period === 'week' || period === 'month' || period === 'year';
+}
 /* harmony default export */ var PeriodSelectorvue_type_script_lang_ts = (Object(external_commonjs_vue_commonjs2_vue_root_Vue_["defineComponent"])({
   props: {
     periods: Array
@@ -7119,6 +7122,7 @@ function isValidDate(d) {
   },
   data() {
     const selectedPeriod = src_MatomoUrl_MatomoUrl.parsed.value.period;
+    const initialSinglePeriod = isSingleCalendarPeriod(selectedPeriod) ? selectedPeriod : 'day';
     return {
       uiSelection: {
         type: 'period',
@@ -7128,16 +7132,17 @@ function isValidDate(d) {
       nextHashUiSelection: null,
       nextHashSelectionKey: null,
       lastKnownHashSelectionKey: null,
-      programmaticRangeLock: null,
-      programmaticDatePickerLock: null,
       piwikMinDate: PeriodSelectorvue_type_script_lang_ts_piwikMinDate,
       piwikMaxDate: PeriodSelectorvue_type_script_lang_ts_piwikMaxDate,
       comparePeriodDropdownOptions: COMPARE_PERIOD_OPTIONS,
       activePresetId: null,
-      activePresetSelection: null,
+      pendingPresetSelection: null,
       periodValue: selectedPeriod,
       dateValue: null,
       selectedPeriod,
+      calendarViewport: selectedPeriod === RANGE_PERIOD ? 'range' : 'single',
+      singleCalendarPeriod: initialSinglePeriod,
+      singleCalendarDate: null,
       startRangeDate: null,
       endRangeDate: null,
       isRangeValid: null,
@@ -7145,7 +7150,8 @@ function isValidDate(d) {
       isComparing: null,
       comparePeriodType: 'previousPeriod',
       compareStartDate: '',
-      compareEndDate: ''
+      compareEndDate: '',
+      compareAppliedSignature: ''
     };
   },
   mounted() {
@@ -7164,7 +7170,11 @@ function isValidDate(d) {
     this.updateSelectedValuesFromHash();
     Object(external_commonjs_vue_commonjs2_vue_root_Vue_["watch"])(() => `${src_MatomoUrl_MatomoUrl.parsed.value.period || ''}|${src_MatomoUrl_MatomoUrl.parsed.value.date || ''}`, this.updateSelectedValuesFromHash);
     this.updateComparisonValuesFromStore();
-    Object(external_commonjs_vue_commonjs2_vue_root_Vue_["watch"])(() => Comparisons_store_instance.getPeriodComparisons(), this.updateComparisonValuesFromStore);
+    this.compareAppliedSignature = this.compareCurrentSignature;
+    Object(external_commonjs_vue_commonjs2_vue_root_Vue_["watch"])(() => Comparisons_store_instance.getPeriodComparisons(), () => {
+      this.updateComparisonValuesFromStore();
+      this.compareAppliedSignature = this.compareCurrentSignature;
+    });
     window.initTopControls(); // must be called when a top control changes width
     this.handleZIndexPositionRelativeCompareDropdownIssue();
   },
@@ -7269,6 +7279,29 @@ function isValidDate(d) {
     },
     canShowMovePeriod() {
       return !this.isRangeSelection && !this.isErrorDisplayed;
+    },
+    compareCurrentSignature() {
+      return JSON.stringify({
+        isComparing: !!this.isComparing,
+        comparePeriodType: this.comparePeriodType || '',
+        compareStartDate: this.compareStartDate || '',
+        compareEndDate: this.compareEndDate || ''
+      });
+    },
+    isCompareDirty() {
+      return this.compareCurrentSignature !== this.compareAppliedSignature;
+    },
+    hasPendingNonRangePeriodChange() {
+      return this.uiSelection.type === 'period' && this.lastInteractionSource === 'period' && this.selectedPeriod !== RANGE_PERIOD;
+    },
+    shouldShowApplyButton() {
+      if (this.pendingPresetSelection) {
+        return true;
+      }
+      if (this.selectedPeriod === RANGE_PERIOD) {
+        return true;
+      }
+      return this.isCompareDirty && !this.hasPendingNonRangePeriodChange;
     }
   },
   methods: {
@@ -7292,30 +7325,23 @@ function isValidDate(d) {
         $element.removeClass('compare-dropdown-open');
       });
     },
-    changeViewedPeriod(period) {
-      // only change period if it's different from what's being shown currently
-      if (period === this.periodValue) {
-        return;
-      }
-      // can't just change to a range period, w/o setting two new dates
-      if (period === RANGE_PERIOD) {
-        return;
-      }
-      this.setPiwikPeriodAndDate(period, this.dateValue);
-    },
     setUiSelection(selection, source) {
       this.uiSelection = selection;
       this.lastInteractionSource = source;
     },
     clearPresetSelection() {
       this.activePresetId = null;
-      this.activePresetSelection = null;
+      this.pendingPresetSelection = null;
     },
     setPendingPeriodAndDate(period, date) {
       this.periodValue = period;
       this.selectedPeriod = period;
       this.dateValue = date;
       this.setRangeStartEndFromPeriod(period, format(date));
+      if (isSingleCalendarPeriod(period)) {
+        this.singleCalendarPeriod = period;
+        this.singleCalendarDate = date;
+      }
     },
     setPiwikPeriodAndDate(period, date) {
       this.setPendingPeriodAndDate(period, date);
@@ -7323,8 +7349,6 @@ function isValidDate(d) {
         type: 'period',
         id: period
       }, 'period');
-      this.programmaticRangeLock = null;
-      this.programmaticDatePickerLock = null;
       const currentDateString = format(date);
       this.clearPresetSelection();
       this.commitSelectionToUrl(currentDateString, this.selectedPeriod);
@@ -7335,6 +7359,7 @@ function isValidDate(d) {
     commitSelectionToUrl(date, period) {
       this.nextHashUiSelection = Object.assign({}, this.uiSelection);
       this.nextHashSelectionKey = this.getSelectionKey(period, date);
+      this.compareAppliedSignature = this.compareCurrentSignature;
       this.propagateNewUrlParams(date, period);
       window.initTopControls();
     },
@@ -7345,37 +7370,33 @@ function isValidDate(d) {
       }, 'period');
       this.selectedPeriod = payload.period;
       this.clearPresetSelection();
-      this.programmaticRangeLock = null;
-      this.programmaticDatePickerLock = null;
+      if (payload.period === RANGE_PERIOD) {
+        this.calendarViewport = 'range';
+        return;
+      }
+      this.calendarViewport = 'single';
+      if (isSingleCalendarPeriod(payload.period)) {
+        this.singleCalendarPeriod = payload.period;
+      }
+      this.singleCalendarDate = null;
     },
     onPeriodOptionDblClick(payload) {
-      this.setUiSelection({
-        type: 'period',
-        id: payload.period
-      }, 'period');
-      this.programmaticRangeLock = null;
-      this.programmaticDatePickerLock = null;
-      this.changeViewedPeriod(payload.period);
+      this.onPeriodOptionSelected(payload);
+      if (payload.period === RANGE_PERIOD || payload.period === this.periodValue || !this.dateValue) {
+        return;
+      }
+      this.setPiwikPeriodAndDate(payload.period, this.dateValue);
     },
     onDatePickerSelected(date) {
-      if (this.programmaticDatePickerLock) {
-        const incomingDate = format(date);
-        const isProgrammaticDatePickerSync = incomingDate === this.programmaticDatePickerLock.targetDate && this.selectedPeriod === this.programmaticDatePickerLock.targetPeriod;
-        this.programmaticDatePickerLock = null;
-        if (isProgrammaticDatePickerSync) {
-          return;
-        }
+      if (this.calendarViewport !== 'single' || this.uiSelection.type !== 'period' || this.selectedPeriod === RANGE_PERIOD) {
+        return;
       }
-      this.lastInteractionSource = 'calendar';
+      this.setUiSelection({
+        type: 'period',
+        id: this.selectedPeriod
+      }, 'calendar');
       this.setPendingCalendarSelection(this.selectedPeriod, date);
-      this.programmaticRangeLock = null;
-      if (this.uiSelection.type === 'preset') {
-        this.setUiSelection({
-          type: 'period',
-          id: this.selectedPeriod
-        }, 'calendar');
-        this.clearPresetSelection();
-      }
+      this.clearPresetSelection();
       this.commitSelectionToUrl(format(date), this.selectedPeriod);
     },
     onPresetDateRangeSelected(selection) {
@@ -7385,18 +7406,19 @@ function isValidDate(d) {
       }, 'preset');
       this.activePresetId = selection.id;
       this.selectedPeriod = selection.period;
-      this.periodValue = selection.period;
       this.dateValue = selection.startDate;
       this.startRangeDate = format(selection.startDate);
       this.endRangeDate = format(selection.endDate);
       this.isRangeValid = true;
-      this.activePresetSelection = selection;
+      this.pendingPresetSelection = selection;
       if (selection.period === RANGE_PERIOD) {
-        this.setProgrammaticRangeLock(this.startRangeDate, this.endRangeDate);
-        this.programmaticDatePickerLock = null;
-      } else {
-        this.programmaticRangeLock = null;
-        this.setProgrammaticDatePickerLock(selection.period, selection.startDate);
+        this.calendarViewport = 'range';
+        return;
+      }
+      this.calendarViewport = 'single';
+      this.singleCalendarDate = selection.startDate;
+      if (isSingleCalendarPeriod(selection.period)) {
+        this.singleCalendarPeriod = selection.period;
       }
     },
     propagateNewUrlParams(date, period) {
@@ -7420,9 +7442,9 @@ function isValidDate(d) {
       }, compareParams));
     },
     onApplyClicked() {
-      if (this.uiSelection.type === 'preset' && this.activePresetSelection && this.activePresetSelection.id === this.uiSelection.id) {
-        this.periodValue = this.selectedPeriod;
-        this.commitSelectionToUrl(this.activePresetSelection.date, this.selectedPeriod);
+      if (this.pendingPresetSelection && this.uiSelection.type === 'preset' && this.pendingPresetSelection.id === this.uiSelection.id) {
+        this.periodValue = this.pendingPresetSelection.period;
+        this.commitSelectionToUrl(this.pendingPresetSelection.date, this.pendingPresetSelection.period);
         return;
       }
       if (this.selectedPeriod === RANGE_PERIOD) {
@@ -7434,7 +7456,20 @@ function isValidDate(d) {
         this.commitSelectionToUrl(dateString, RANGE_PERIOD);
         return;
       }
-      this.setPiwikPeriodAndDate(this.selectedPeriod, this.dateValue);
+      if (!this.isCompareDirty || this.hasPendingNonRangePeriodChange) {
+        return;
+      }
+      if (this.periodValue === RANGE_PERIOD) {
+        if (!this.startRangeDate || !this.endRangeDate) {
+          return;
+        }
+        this.commitSelectionToUrl(`${this.startRangeDate},${this.endRangeDate}`, RANGE_PERIOD);
+        return;
+      }
+      if (!this.dateValue) {
+        return;
+      }
+      this.commitSelectionToUrl(format(this.dateValue), this.periodValue);
     },
     updateComparisonValuesFromStore() {
       this.comparePeriodType = 'previousPeriod';
@@ -7488,29 +7523,21 @@ function isValidDate(d) {
       this.startRangeDate = null;
       this.endRangeDate = null;
     },
-    applyDateValuesFromHash(period, date, syncedUiSelection) {
+    applyDateValuesFromHash(period, date) {
       if (period === RANGE_PERIOD) {
         const periodObj = Periods_Periods.get(period).parse(date);
         const [startDate, endDate] = periodObj.getDateRange();
         this.dateValue = startDate;
         this.startRangeDate = format(startDate);
         this.endRangeDate = format(endDate);
-        if ((syncedUiSelection === null || syncedUiSelection === void 0 ? void 0 : syncedUiSelection.type) === 'preset') {
-          this.setProgrammaticRangeLock(this.startRangeDate, this.endRangeDate);
-          this.programmaticDatePickerLock = null;
-        } else {
-          this.programmaticRangeLock = null;
-          this.programmaticDatePickerLock = null;
-        }
         return;
       }
       this.dateValue = parseDate(date);
       this.setRangeStartEndFromPeriod(period, date);
-      this.programmaticRangeLock = null;
-      this.programmaticDatePickerLock = (syncedUiSelection === null || syncedUiSelection === void 0 ? void 0 : syncedUiSelection.type) === 'preset' ? {
-        targetPeriod: period,
-        targetDate: format(this.dateValue)
-      } : null;
+      if (isSingleCalendarPeriod(period)) {
+        this.singleCalendarPeriod = period;
+      }
+      this.singleCalendarDate = this.dateValue;
     },
     updateSelectedValuesFromHash() {
       const date = src_MatomoUrl_MatomoUrl.parsed.value.date || '';
@@ -7529,7 +7556,10 @@ function isValidDate(d) {
       } catch (e) {
         return;
       }
-      this.applyDateValuesFromHash(period, date, syncedUiSelection);
+      this.applyDateValuesFromHash(period, date);
+      this.pendingPresetSelection = null;
+      this.calendarViewport = period === RANGE_PERIOD ? 'range' : 'single';
+      this.compareAppliedSignature = this.compareCurrentSignature;
     },
     setRangeStartEndFromPeriod(period, dateStr) {
       const dateRange = Periods_Periods.parse(period, dateStr).getDateRange();
@@ -7539,54 +7569,27 @@ function isValidDate(d) {
     getSelectionKey(period, date) {
       return `${period}|${date}`;
     },
-    setProgrammaticRangeLock(start, end) {
-      if (!start || !end) {
-        this.programmaticRangeLock = null;
-        return;
-      }
-      this.programmaticRangeLock = {
-        targetRange: `${start},${end}`
-      };
-    },
-    setProgrammaticDatePickerLock(period, date) {
-      if (!date) {
-        this.programmaticDatePickerLock = null;
-        return;
-      }
-      this.programmaticDatePickerLock = {
-        targetPeriod: period,
-        targetDate: format(date)
-      };
-    },
     onRangeChange(start, end) {
+      if (this.calendarViewport !== 'range' || this.uiSelection.type !== 'period' || this.selectedPeriod !== RANGE_PERIOD) {
+        return;
+      }
       if (!start || !end) {
-        if (this.selectedPeriod === RANGE_PERIOD) {
-          this.isRangeValid = false;
-        }
+        this.isRangeValid = false;
         return;
       }
       this.isRangeValid = true;
       this.startRangeDate = start;
       this.endRangeDate = end;
-      if (this.programmaticRangeLock) {
-        const incomingRange = `${start},${end}`;
-        const isProgrammaticSyncRange = incomingRange === this.programmaticRangeLock.targetRange;
-        this.programmaticRangeLock = null;
-        if (isProgrammaticSyncRange) {
-          return;
-        }
-      }
-      if (this.selectedPeriod !== RANGE_PERIOD) {
-        return;
-      }
       this.setUiSelection({
         type: 'period',
         id: RANGE_PERIOD
       }, 'range');
-      this.clearPresetSelection();
     },
     isApplyEnabled() {
-      if (this.selectedPeriod === RANGE_PERIOD && !this.isRangeValid) {
+      if (!this.shouldShowApplyButton) {
+        return false;
+      }
+      if (this.selectedPeriod === RANGE_PERIOD && !this.pendingPresetSelection && !this.isRangeValid) {
         return false;
       }
       if (this.isComparing && this.comparePeriodType === 'custom' && !this.isCompareRangeValid()) {
@@ -7641,7 +7644,7 @@ function isValidDate(d) {
       if (this.dateValue > PeriodSelectorvue_type_script_lang_ts_piwikMaxDate) {
         this.dateValue = PeriodSelectorvue_type_script_lang_ts_piwikMaxDate;
       }
-      this.onApplyClicked();
+      this.setPiwikPeriodAndDate(this.periodValue, newDate);
     },
     isPeriodMoveDisabled(direction) {
       // disable period move when date range is used or when we would go out of the min/max dates
@@ -7665,7 +7668,7 @@ function isValidDate(d) {
 
 
 
-PeriodSelectorvue_type_script_lang_ts.render = PeriodSelectorvue_type_template_id_22e6ffc4_render
+PeriodSelectorvue_type_script_lang_ts.render = PeriodSelectorvue_type_template_id_22f2b031_render
 
 /* harmony default export */ var PeriodSelector = (PeriodSelectorvue_type_script_lang_ts);
 // CONCATENATED MODULE: ./node_modules/@vue/cli-plugin-babel/node_modules/cache-loader/dist/cjs.js??ref--13-0!./node_modules/@vue/cli-plugin-babel/node_modules/thread-loader/dist/cjs.js!./node_modules/babel-loader/lib!./node_modules/@vue/cli-service/node_modules/vue-loader-v16/dist/templateLoader.js??ref--6!./node_modules/@vue/cli-service/node_modules/cache-loader/dist/cjs.js??ref--1-0!./node_modules/@vue/cli-service/node_modules/vue-loader-v16/dist??ref--1-1!./plugins/CoreHome/vue/src/ReportingMenu/ReportingMenu.vue?vue&type=template&id=ebf172cc
