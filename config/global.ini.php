@@ -557,6 +557,18 @@ enable_framed_settings = 0
 ; information view the FAQ: https://matomo.org/faq/troubleshooting/faq_147/
 enable_framed_allow_write_admin_token_auth = 0
 
+; Allow using token_auths with write or admin access for specific non-API requests by exact
+; Module.Action match (case-sensitive).
+;
+; This has no effect if enable_framed_allow_write_admin_token_auth = 1.
+;
+; Using write or admin token_auths can be seen as a security risk,
+; though it can be necessary in some use cases. We do not recommend enabling this setting.
+;
+; Example:
+; token_auth_write_admin_allowed_module_actions[] = "Widgetize.iframe"
+; token_auth_write_admin_allowed_module_actions[] = "SomePlugin.someMethod"
+
 ; Set to 1 to only allow tokens to be used in a secure way (e.g. via POST requests). This will completely prevent using
 ; token_auth as URL parameter in GET requests. When enabled all new authentication tokens
 ; will be created for Secure use only, and previously created tokens will only be accepted in a secure way (POST requests).

@@ -234,6 +234,95 @@ class RequestTest extends IntegrationTestCase
         Request::checkTokenAuthIsNotLimited('SomePlugin', 'someMethod');
     }
 
+    public function testCheckTokenAuthIsNotLimitedAllowsWriteTokenAuthIfModuleActionConfigSet()
+    {
+        Config::getInstance()->General['enable_framed_allow_write_admin_token_auth'] = 0;
+        Config::getInstance()->General['token_auth_write_admin_allowed_module_actions'] = ['SomePlugin.someMethod'];
+
+        $this->idSitesAccess['view'] = [];
+        $this->idSitesAccess['write'] = [1];
+        $this->access->reloadAccess($this->auth);
+        $this->access->setSuperUserAccess(false);
+        $this->assertFalse($this->access->hasSuperUserAccess());
+        $this->assertTrue($this->access->isUserHasSomeWriteAccess());
+
+        Common::$isCliMode = false;
+
+        Request::checkTokenAuthIsNotLimited('SomePlugin', 'someMethod');
+    }
+
+    public function testCheckTokenAuthIsNotLimitedAllowsAdminTokenAuthIfModuleActionConfigSet()
+    {
+        Config::getInstance()->General['enable_framed_allow_write_admin_token_auth'] = 0;
+        Config::getInstance()->General['token_auth_write_admin_allowed_module_actions'] = ['SomePlugin.someMethod'];
+
+        $this->idSitesAccess['view'] = [];
+        $this->idSitesAccess['admin'] = [1];
+        $this->access->reloadAccess($this->auth);
+        $this->access->setSuperUserAccess(false);
+        $this->assertFalse($this->access->hasSuperUserAccess());
+        $this->assertTrue($this->access->isUserHasSomeAdminAccess());
+
+        Common::$isCliMode = false;
+
+        Request::checkTokenAuthIsNotLimited('SomePlugin', 'someMethod');
+    }
+
+    public function testCheckTokenAuthIsNotLimitedDoesNotAllowWriteTokenAuthIfModuleActionConfigCaseDoesNotMatch()
+    {
+        Config::getInstance()->General['enable_framed_allow_write_admin_token_auth'] = 0;
+        Config::getInstance()->General['token_auth_write_admin_allowed_module_actions'] = ['someplugin.someMethod'];
+
+        $this->expectException(\Exception::class);
+        $this->expectExceptionMessage('Widgetize_ViewAccessRequired');
+
+        $this->idSitesAccess['view'] = [];
+        $this->idSitesAccess['write'] = [1];
+        $this->access->reloadAccess($this->auth);
+        $this->access->setSuperUserAccess(false);
+        $this->assertFalse($this->access->hasSuperUserAccess());
+        $this->assertTrue($this->access->isUserHasSomeWriteAccess());
+
+        Common::$isCliMode = false;
+
+        Request::checkTokenAuthIsNotLimited('SomePlugin', 'someMethod');
+    }
+
+    public function testCheckTokenAuthIsNotLimitedAllowsWriteTokenAuthIfCurrentModuleActionIsInMultipleConfiguredValues()
+    {
+        Config::getInstance()->General['enable_framed_allow_write_admin_token_auth'] = 0;
+        Config::getInstance()->General['token_auth_write_admin_allowed_module_actions'] = [
+            'OtherPlugin.otherMethod',
+            'SomePlugin.someMethod',
+            'ThirdPlugin.thirdMethod',
+        ];
+
+        $this->idSitesAccess['view'] = [];
+        $this->idSitesAccess['write'] = [1];
+        $this->access->reloadAccess($this->auth);
+        $this->access->setSuperUserAccess(false);
+        $this->assertFalse($this->access->hasSuperUserAccess());
+        $this->assertTrue($this->access->isUserHasSomeWriteAccess());
+
+        Common::$isCliMode = false;
+
+        Request::checkTokenAuthIsNotLimited('SomePlugin', 'someMethod');
+    }
+
+    public function testCheckTokenAuthIsNotLimitedDoesNotAllowSuperUserTokenAuthIfModuleActionConfigSet()
+    {
+        Config::getInstance()->General['enable_framed_allow_write_admin_token_auth'] = 0;
+        Config::getInstance()->General['token_auth_write_admin_allowed_module_actions'] = ['SomePlugin.someMethod'];
+
+        $this->expectException(\Exception::class);
+        $this->expectExceptionMessage('Widgetize_TooHighAccessLevel');
+
+        Common::$isCliMode = false;
+        $this->access->setSuperUserAccess(true);
+
+        Request::checkTokenAuthIsNotLimited('SomePlugin', 'someMethod');
+    }
+
     public function testCheckTokenAuthIsNotLimitedAllowsViewTokenAuthIfConfigSet()
     {
         Config::getInstance()->General['enable_framed_allow_write_admin_token_auth'] = 1;
